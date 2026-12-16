@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Kuartos: K modular con signo de añadir</title>
+  <g id="background">
+    <rect width="1024" height="1024" fill="#0F1626" />
+  </g>
+  <g id="main-shape">
+    <rect x="276" y="246" width="116" height="532" rx="28" fill="#EEF1F7" />
+    <path d="M426 532H511Q526 532 536 544L737 748Q760 778 724 778H659Q638 778 624 763L418 553Q402 532 426 532Z" fill="#EEF1F7" />
+  </g>
+  <g id="accent">
+    <path d="M425 488H510Q526 488 537 476L739 272Q759 246 725 246H659Q639 246 624 261L417 467Q402 488 425 488Z" fill="#B9A6FF" />
+    <path d="M780 366v100 M730 416h100" fill="none" stroke="#B9A6FF" stroke-width="36" stroke-linecap="round" />
+  </g>
+</svg>

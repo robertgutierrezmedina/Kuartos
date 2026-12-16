@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayuda · Kuartos</title>
+<meta name="description" content="Ayuda de Kuartos, la app para apuntar tus gastos e ingresos en el iPhone. Preguntas frecuentes y contacto.">
+<meta name="theme-color" content="#0F1626">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fuentes/rethink-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="envoltorio">
+    <a class="marca" href="./">
+      <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#182238"/><rect x="276" y="246" width="116" height="532" rx="28" fill="#EEF1F7"/><path d="M426 532H511Q526 532 536 544L737 748Q760 778 724 778H659Q638 778 624 763L418 553Q402 532 426 532Z" fill="#EEF1F7"/><path d="M425 488H510Q526 488 537 476L739 272Q759 246 725 246H659Q639 246 624 261L417 467Q402 488 425 488Z" fill="#B9A6FF"/><path d="M780 366v100 M730 416h100" fill="none" stroke="#B9A6FF" stroke-width="36" stroke-linecap="round"/></svg>
+      Kuartos
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="./" aria-current="page">Ayuda</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+  </div>
+</header>
+
+<main class="envoltorio">
+
+  <section class="portada">
+    <h1>¿Algo no te cuadra?</h1>
+    <p>Kuartos es una app para iPhone donde apuntas tus gastos e ingresos y ves en qué se te va el dinero. Aquí tienes las dudas más habituales y una forma de escribirnos.</p>
+  </section>
+
+  <section class="seccion" aria-labelledby="datos">
+    <h2 id="datos">Tus datos</h2>
+    <div class="preguntas">
+      <details>
+        <summary>¿Dónde se guardan mis movimientos?</summary>
+        <div class="respuesta">
+          <p>En tu iPhone. Kuartos no tiene servidor ni cuentas de usuario, así que nadie más que tú ve tus importes, categorías o notas.</p>
+          <p>Si activas la copia en iCloud, los datos también se guardan en <strong>tu</strong> cuenta de iCloud, a la que solo accedes tú. Lo explicamos con detalle en la <a href="privacidad.html">política de privacidad</a>.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Necesito crear una cuenta?</summary>
+        <div class="respuesta">
+          <p>No. Abres la app, eliges cómo quieres llevar tu presupuesto y empiezas a apuntar. No pedimos email, nombre ni contraseña.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Cómo paso mis datos a otro iPhone o al Mac?</summary>
+        <div class="respuesta">
+          <p>Activa <span class="ruta">Perfil › Datos › Copia en iCloud</span> en los dos dispositivos, con la misma cuenta de Apple. Los movimientos se sincronizan solos.</p>
+          <p>Si prefieres no usar iCloud, en <span class="ruta">Perfil › Datos</span> puedes exportar un CSV y luego importarlo en el otro dispositivo.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Cómo borro todos mis datos?</summary>
+        <div class="respuesta">
+          <p>Ve a <span class="ruta">Perfil › Datos › Borrar todos los datos</span> y confírmalo. Se borra todo lo que hay en el iPhone y, si usas iCloud, también la copia.</p>
+          <p>Si borras la app sin hacer esto, la copia de iCloud se queda en tu cuenta. Puedes eliminarla desde <span class="ruta">Ajustes › [tu nombre] › iCloud › Gestionar almacenamiento › Kuartos</span>.</p>
+          <p>No podemos recuperar datos borrados, porque nunca los tenemos.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="apuntar">
+    <h2 id="apuntar">Apuntar gastos</h2>
+    <div class="preguntas">
+      <details>
+        <summary>¿Puedo importar los movimientos de mi banco?</summary>
+        <div class="respuesta">
+          <p>Sí. Descarga los movimientos desde la web o la app de tu banco en Excel o CSV y ábrelos en <span class="ruta">Perfil › Datos › Importar</span>. Kuartos te deja elegir qué columna es la fecha, el importe y el concepto, y no repite los que ya tenías.</p>
+          <p>El archivo se lee en tu iPhone. Kuartos no se conecta a tu banco ni te pide sus claves.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Cómo apunto los pagos con Apple Pay sin hacer nada?</summary>
+        <div class="respuesta">
+          <p>Con una automatización de la app Atajos de Apple: cada vez que pagas con una tarjeta de Wallet, Atajos pasa a Kuartos el importe, el comercio y el nombre de la tarjeta. La guía paso a paso está en <span class="ruta">Perfil › Apple Pay</span>.</p>
+          <p>Kuartos nunca ve el número de tu tarjeta. Los pagos entran marcados «Por revisar» hasta que les pones categoría, y la app aprende qué categoría va con cada comercio.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Cómo funciona lo de la foto del ticket?</summary>
+        <div class="respuesta">
+          <p>Al añadir un gasto, toca <span class="ruta">Hacer foto</span> o <span class="ruta">Subir ticket</span>. Kuartos lee el total y propone una categoría. Revisa el importe antes de guardar.</p>
+          <p>El texto se reconoce en el propio iPhone y la foto no se guarda.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Puedo apuntar gastos que se repiten cada mes?</summary>
+        <div class="respuesta">
+          <p>Sí, en <span class="ruta">Perfil › Recurrentes</span>. El alquiler, la nómina o una suscripción se apuntan solos el día que toca.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Puedo cambiar cómo llevo el presupuesto?</summary>
+        <div class="respuesta">
+          <p>Sí, en <span class="ruta">Perfil › Presupuesto</span>. Hay cuatro modos: un tope total al mes, fijos y variables por separado, un tope por categorías o solo apuntar sin límite. El inicio y las estadísticas se adaptan al modo que elijas.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="seguridad">
+    <h2 id="seguridad">Seguridad</h2>
+    <div class="preguntas">
+      <details>
+        <summary>¿Puedo proteger la app con Face ID?</summary>
+        <div class="respuesta">
+          <p>Sí, en <span class="ruta">Perfil › Privacidad › Face ID al abrir</span>. Si Face ID no está disponible, se pide el código del iPhone. Tu cara la comprueba el propio iPhone: Kuartos solo recibe un sí o un no.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Puedo ocultar los importes?</summary>
+        <div class="respuesta">
+          <p>Sí, con <span class="ruta">Perfil › Privacidad › Ocultar importes</span>. Útil si abres la app delante de otras personas.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Kuartos cuesta algo?</summary>
+        <div class="respuesta">
+          <p>No. Es gratis, sin compras dentro de la app y sin publicidad.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto" aria-labelledby="escribenos">
+    <h2 id="escribenos">¿No encuentras la respuesta?</h2>
+    <p>Cuéntanos qué te pasa o qué echas en falta. Si nos dejas un contacto, te respondemos ahí. No hace falta que nos mandes capturas con importes reales.</p>
+    <!-- Formulario de contacto (Google Forms). Si cambia, actualízalo también en privacidad.html. -->
+    <a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLSftUtOBoBMULM1DVAUEu18ZcZ1IjITRUM7AZcEYZ1zPxQmrIA/viewform">Escribirnos</a>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="envoltorio">
+    <span>Kuartos para iPhone</span>
+    <a href="privacidad.html">Política de privacidad</a>
+  </div>
+</footer>
+
+</body>
+</html>
